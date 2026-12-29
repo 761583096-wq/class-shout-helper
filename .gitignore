@@ -1,0 +1,5 @@
+out/
+release/ClassShout-Win7/ClassShoutClient.exe
+*.png
+*.user
+*.suo
